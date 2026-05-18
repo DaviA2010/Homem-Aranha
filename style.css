@@ -1,0 +1,41 @@
+.imagem1{
+    background-size: cover;
+    background-image: url('miranha.jpg');
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+.imagem2{
+    background-size: cover;
+    background-image: url('miranha2.jpg');
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    height: 500px;
+}
+.titulo{
+    background-color: red;
+    color: White;
+    margin: 0 auto;
+    text-align: center;
+    width: 175px;
+}
+.subtitulo{
+    background-color: blue;
+    color: goldenrod;
+    margin: 0 auto;
+    text-align: center;
+    width: 175px;
+}
+.elenco{
+    background-color: white;
+    font-family: Arial;
+    color: black;
+    text-align: center;
+    margin: 100 px;
+}
+.sinopse{
+    background-color: white;
+    font-family: Arial;
+    color: black;
+    text-align: center;
+    margin: 100 px;
+}
